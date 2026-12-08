@@ -40,6 +40,6 @@ Currently serving as a **Senior Data Engineer at Banco Tanner**. Throughout my c
 
 ## 📬 Let's Connect
 
-*   **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+*   **LinkedIn:** www.linkedin.com/in/dannymanriquez)
 *   **Email:** danny.manriquez@gmail.com
 *   **Location:** Santiago, Chile 🇨🇱
